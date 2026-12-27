@@ -1,0 +1,6 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.profile-avatar {
+    font-family: "Playfair Display", serif
+}

@@ -1,0 +1,7 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.customer-table td:nth-child(4) {
+    font-weight: 800;
+    color: #b56b13
+}

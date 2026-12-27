@@ -1,0 +1,6 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.customer-table td:last-child {
+    min-width: 175px
+}

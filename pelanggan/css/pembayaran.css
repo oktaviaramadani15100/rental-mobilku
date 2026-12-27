@@ -1,0 +1,450 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.customer-table td:nth-child(4) {
+    font-weight: 800;
+    color: #087ac4
+}
+
+
+/* =====================================
+   PEMBAYARAN RENTALKU
+===================================== */
+
+.payment-panel,
+.history-panel {
+    background: #ffffff;
+    border: 1px solid #dce7ef;
+    border-radius: 15px;
+    padding: 26px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(10, 40, 65, 0.045);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.panel-heading h2 {
+    margin: 7px 0;
+    color: #09283e;
+}
+
+.panel-heading p {
+    color: #64788a;
+    margin: 0;
+}
+
+.payment-code {
+    padding: 9px 13px;
+    background: #eaf6fd;
+    color: #087eb5;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.booking-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 20px;
+    background: #f6f9fc;
+    border: 1px solid #e5edf3;
+    border-radius: 11px;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.summary-item span,
+.total-payment span {
+    color: #718396;
+    font-size: 13px;
+}
+
+.summary-item strong {
+    color: #102e45;
+    font-size: 14px;
+}
+
+.total-payment {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    background: #06283d;
+    color: #ffffff;
+    border-radius: 11px;
+    padding: 20px;
+    margin: 18px 0 28px;
+}
+
+.total-payment div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.total-payment span {
+    color: #b9d3e2;
+}
+
+.total-payment strong {
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.total-payment i {
+    font-size: 30px;
+    color: #5bc7f3;
+}
+
+.form-heading {
+    margin-bottom: 17px;
+}
+
+.form-heading h3 {
+    margin-bottom: 6px;
+    color: #102e45;
+}
+
+.form-heading p {
+    color: #718396;
+    margin: 0;
+    font-size: 14px;
+}
+
+.payment-methods {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.method-option {
+    cursor: pointer;
+}
+
+.method-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.method-card {
+    min-height: 125px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    padding: 15px;
+    border: 1px solid #dce6ee;
+    border-radius: 11px;
+    text-align: center;
+    transition: .2s ease;
+}
+
+.method-card i {
+    font-size: 25px;
+    color: #0788c3;
+}
+
+.method-card strong {
+    color: #15354b;
+    font-size: 14px;
+}
+
+.method-card small {
+    color: #718396;
+    font-size: 12px;
+}
+
+.method-option input:checked + .method-card {
+    border: 2px solid #0788c3;
+    background: #eff9ff;
+    box-shadow: 0 4px 15px rgba(8, 126, 181, .10);
+}
+
+.payment-instruction {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 15px;
+    margin: 19px 0;
+    background: #eff8ff;
+    color: #194d6b;
+    border: 1px solid #d0eafa;
+    border-radius: 10px;
+}
+
+.payment-instruction i {
+    font-size: 19px;
+    margin-top: 2px;
+}
+
+.payment-instruction p {
+    margin: 0;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.upload-area {
+    padding: 20px;
+    margin: 18px 0;
+    background: #fbfdff;
+    border: 1px dashed #8dbbd3;
+    border-radius: 11px;
+}
+
+.upload-area[hidden] {
+    display: none !important;
+}
+
+.upload-area label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.upload-area label i {
+    color: #0788c3;
+    font-size: 30px;
+}
+
+.upload-area label strong {
+    color: #16364d;
+}
+
+.upload-area label span,
+.upload-area small {
+    color: #718396;
+    font-size: 12px;
+}
+
+.upload-area input[type="file"] {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    border: 1px solid #dce6ee;
+    border-radius: 8px;
+    background: white;
+    box-sizing: border-box;
+}
+
+.selected-file {
+    margin-top: 10px;
+    color: #087eb5;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.payment-confirmation {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 14px;
+    margin: 18px 0;
+    background: #f5f8fa;
+    border-radius: 9px;
+    color: #62778a;
+}
+
+.payment-confirmation i {
+    color: #0788c3;
+    margin-top: 3px;
+}
+
+.payment-confirmation p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.btn-pay {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 23px;
+    border: none;
+    border-radius: 9px;
+    background: #0788c3;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.btn-pay:hover {
+    background: #056b9c;
+    transform: translateY(-1px);
+}
+
+.payment-status-box {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 11px;
+    background: #eff8ff;
+    border: 1px solid #cfe8f7;
+    color: #194d6b;
+}
+
+.payment-status-box > i {
+    font-size: 24px;
+    color: #0788c3;
+}
+
+.payment-status-box p {
+    margin: 7px 0 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.payment-alert {
+    padding: 14px 17px;
+    margin-bottom: 18px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.payment-alert.success {
+    color: #166534;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+}
+
+.payment-alert.error {
+    color: #991b1b;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.history-icon {
+    font-size: 27px;
+    color: #0788c3;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.payment-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.payment-table th {
+    padding: 14px;
+    background: #f3f7fa;
+    color: #365268;
+    text-align: left;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.payment-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #e8eef3;
+    color: #40596d;
+    font-size: 13px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-badge.success {
+    color: #166534;
+    background: #dcfce7;
+}
+
+.status-badge.pending {
+    color: #92400e;
+    background: #fef3c7;
+}
+
+.status-badge.rejected {
+    color: #991b1b;
+    background: #fee2e2;
+}
+
+.status-badge.neutral {
+    color: #475569;
+    background: #e2e8f0;
+}
+
+.btn-small {
+    display: inline-block;
+    padding: 8px 11px;
+    background: #0788c3;
+    color: white;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn-small.secondary {
+    background: #eaf2f7;
+    color: #24516d;
+}
+
+.empty-row {
+    text-align: center;
+    padding: 25px !important;
+    color: #718396 !important;
+}
+
+@media (max-width: 768px) {
+    .payment-panel,
+    .history-panel {
+        padding: 18px;
+    }
+
+    .panel-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .booking-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+
+    .method-card {
+        min-height: 100px;
+    }
+
+    .total-payment strong {
+        font-size: 21px;
+    }
+}
+[hidden] {
+    display: none !important;
+}

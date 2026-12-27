@@ -1,0 +1,15 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.summary-box .status {
+    background: #dff8ee;
+    color: #13815b
+}
+
+.detail-vehicle-image {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 9px;
+}

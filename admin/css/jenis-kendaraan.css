@@ -1,0 +1,266 @@
+.jenis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.jenis-header h1 {
+    font-size: 23px;
+    margin: 4px 0;
+}
+
+.jenis-header p {
+    color: #8493a3;
+    font-size: 12px;
+    margin: 0;
+}
+
+.jenis-summary {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 190px));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.jenis-summary-card {
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 11px;
+    padding: 14px 16px;
+}
+
+.jenis-summary-card span {
+    display: block;
+    font-size: 11px;
+    color: #8493a3;
+    margin-bottom: 6px;
+}
+
+.jenis-summary-card strong {
+    font-size: 23px;
+    color: #243247;
+}
+
+.jenis-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.jenis-toolbar form {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    max-width: 460px;
+}
+
+.jenis-toolbar input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #e1e7ef;
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+}
+
+.jenis-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.jenis-table th {
+    background: #f7f9fc;
+    color: #718096;
+    font-weight: 600;
+    text-align: left;
+    padding: 12px;
+    white-space: nowrap;
+}
+
+.jenis-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #edf0f4;
+    color: #465569;
+    vertical-align: middle;
+}
+
+.jenis-table tr:last-child td {
+    border-bottom: none;
+}
+
+.jenis-name {
+    font-weight: 700;
+    color: #26364a !important;
+}
+
+.jenis-description {
+    max-width: 350px;
+    color: #8493a3 !important;
+    line-height: 1.5;
+}
+
+.jenis-count {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.jenis-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.jenis-actions a,
+.jenis-actions button {
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.jenis-edit {
+    color: #2563eb;
+    background: #eff6ff;
+}
+
+.jenis-delete {
+    color: #dc2626;
+    background: #fef2f2;
+}
+
+.jenis-actions form {
+    margin: 0;
+}
+
+.jenis-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(15, 23, 42, .55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.jenis-modal {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: 13px;
+    padding: 22px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, .18);
+}
+
+.jenis-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.jenis-modal-header h2 {
+    font-size: 18px;
+    margin: 0 0 5px;
+}
+
+.jenis-modal-header p {
+    font-size: 11px;
+    color: #8493a3;
+    margin: 0;
+}
+
+.jenis-modal-close {
+    font-size: 21px;
+    color: #64748b;
+    text-decoration: none;
+}
+
+.jenis-form-group {
+    margin-bottom: 15px;
+}
+
+.jenis-form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #344256;
+    margin-bottom: 7px;
+}
+
+.jenis-form-group input,
+.jenis-form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #e1e7ef;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.jenis-form-group input:focus,
+.jenis-form-group textarea:focus {
+    border-color: #3b82f6;
+}
+
+.jenis-form-group textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+.jenis-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.jenis-cancel {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media(max-width: 650px) {
+    .jenis-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .jenis-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .jenis-toolbar {
+        align-items: stretch;
+    }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .jenis-table {
+        min-width: 650px;
+    }
+}

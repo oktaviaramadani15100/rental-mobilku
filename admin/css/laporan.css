@@ -1,0 +1,454 @@
+
+.report-subtitle {
+    color: #8994a5;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* FILTER */
+.report-filter-panel {
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 18px 0 22px;
+}
+
+.report-filter-form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.report-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 165px;
+}
+
+.report-field label {
+    color: #475467;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.report-field input {
+    height: 38px;
+    box-sizing: border-box;
+    border: 1px solid #e1e6ed;
+    border-radius: 8px;
+    padding: 0 10px;
+    color: #344054;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.report-field input:focus {
+    border-color: #1685d2;
+    box-shadow: 0 0 0 3px rgba(22, 133, 210, .09);
+}
+
+.report-btn {
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 13px;
+    border: 0;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.report-btn.primary {
+    background: #087ac4;
+}
+
+.report-btn.excel {
+    background: #168354;
+}
+
+.report-btn.pdf {
+    background: #d64c4c;
+}
+
+.report-btn:hover {
+    filter: brightness(.94);
+}
+
+/* JUDUL SECTION */
+.report-heading {
+    margin: 20px 0 12px;
+}
+
+.report-heading h2 {
+    color: #263448;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.report-heading p {
+    color: #8994a5;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* STATISTIK */
+.report-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+    margin-bottom: 17px;
+}
+
+.report-stat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 12px;
+}
+
+.report-icon {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.report-icon.blue {
+    color: #2684d9;
+    background: #e9f3ff;
+}
+
+.report-icon.green {
+    color: #168354;
+    background: #e5f7ee;
+}
+
+.report-icon.orange {
+    color: #e99535;
+    background: #fff3e5;
+}
+
+.report-icon.purple {
+    color: #8758d5;
+    background: #f1eaff;
+}
+
+.report-stat small {
+    display: block;
+    color: #8994a5;
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.report-stat strong {
+    display: block;
+    color: #263448;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+/* PANEL */
+.report-panel {
+    background: #fff;
+    border: 1px solid #edf0f4;
+    border-radius: 12px;
+    padding: 17px;
+    margin-bottom: 16px;
+}
+
+.report-panel-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.report-panel-title h2 {
+    color: #263448;
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+.report-panel-title span {
+    color: #8994a5;
+    font-size: 11px;
+}
+
+/* STATUS BOOKING */
+.report-status-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.report-status-item {
+    padding: 13px;
+    border: 1px solid #edf0f4;
+    border-radius: 9px;
+    background: #fafbfd;
+}
+
+.report-status-item span {
+    display: block;
+    color: #8994a5;
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+
+.report-status-item strong {
+    color: #263448;
+    font-size: 20px;
+}
+
+/* TABEL DETAIL */
+.report-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.report-table th {
+    padding: 12px 10px;
+    color: #667085;
+    background: #f8fafc;
+    text-align: left;
+    font-size: 10px;
+    white-space: nowrap;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.report-table td {
+    padding: 12px 10px;
+    color: #475467;
+    font-size: 11px;
+    border-bottom: 1px solid #f0f2f5;
+    vertical-align: middle;
+}
+
+.report-table td strong {
+    display: block;
+    color: #263448;
+    font-weight: 650;
+}
+
+.report-table td small {
+    display: block;
+    color: #98a2b3;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.report-badge {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.report-badge.menunggu {
+    color: #b7791f;
+    background: #fff4db;
+}
+
+.report-badge.dikonfirmasi {
+    color: #2674bd;
+    background: #e9f3ff;
+}
+
+.report-badge.berjalan {
+    color: #7651b5;
+    background: #f1eaff;
+}
+
+.report-badge.selesai {
+    color: #168354;
+    background: #e5f7ee;
+}
+
+.report-badge.dibatalkan {
+    color: #b54747;
+    background: #ffeded;
+}
+
+.report-empty {
+    text-align: center !important;
+    padding: 35px 10px !important;
+    color: #98a2b3 !important;
+}
+
+.report-empty i {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.report-empty p {
+    margin: 0;
+}
+
+.report-footnote {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #8994a5;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.report-footnote i {
+    color: #2684d9;
+    margin-top: 2px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .report-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .report-status-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .report-filter-form {
+        align-items: stretch;
+    }
+
+    .report-field {
+        flex: 1 1 100%;
+    }
+
+    .report-btn {
+        flex: 1;
+    }
+
+    .report-stats {
+        gap: 9px;
+    }
+
+    .report-stat {
+        padding: 11px;
+        gap: 8px;
+    }
+
+    .report-icon {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .report-stat strong {
+        font-size: 15px;
+    }
+
+    .report-status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .report-panel {
+        padding: 12px;
+    }
+}
+
+/* TAMPILAN CETAK / SIMPAN PDF */
+@media print {
+    @page {
+        size: landscape;
+        margin: 12mm;
+    }
+
+    body {
+        background: #fff !important;
+        color: #222 !important;
+    }
+
+    .sidebar,
+    .topbar,
+    .report-filter-panel,
+    .report-footnote {
+        display: none !important;
+    }
+
+    .layout,
+    .main,
+    .content {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .eyebrow {
+        display: none !important;
+    }
+
+    .heading {
+        display: block !important;
+        margin: 0 0 15px !important;
+        color: #222 !important;
+        font-size: 22px !important;
+    }
+
+    .report-stats {
+        grid-template-columns: repeat(4, 1fr) !important;
+    }
+
+    .report-stat,
+    .report-panel {
+        break-inside: avoid;
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+
+    .report-table {
+        min-width: 0 !important;
+        width: 100% !important;
+    }
+
+    .report-table th,
+    .report-table td {
+        padding: 7px 5px !important;
+        color: #222 !important;
+        font-size: 9px !important;
+    }
+
+    .report-table-wrap {
+        overflow: visible !important;
+    }
+
+    .report-badge {
+        color: #222 !important;
+        background: transparent !important;
+        border: 1px solid #aaa;
+    }
+}

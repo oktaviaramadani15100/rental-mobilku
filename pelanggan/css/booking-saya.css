@@ -1,0 +1,37 @@
+@import url('style.css');
+@import url('customer-pages.css');
+
+.page-content .stat-row {
+    margin-bottom: 22px
+}
+
+.info-note a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #087ac4;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.info-note a:hover {
+    background-color: #065f99;
+}
+
+.btn-lihat-kendaraan {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #087ac4;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-lihat-kendaraan:hover {
+    background: #065f99;
+}
